@@ -1,0 +1,6 @@
+{
+  "name": "MindPing",
+  "description": "MindPing is a high-performance cognitive assistant for capturing thoughts, visualizing route-based tasks, and organizing priorities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
