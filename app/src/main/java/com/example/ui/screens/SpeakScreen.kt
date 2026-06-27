@@ -52,12 +52,10 @@ fun SpeakScreen(viewModel: MainViewModel) {
         "Pick up coffee from Starbucks"
     )
 
-    Column(
+    Box(
         modifier = Modifier
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.background)
-            .padding(horizontal = 24.dp)
-            .padding(bottom = 100.dp)
     ) {
         if (isDark) {
             // --- KINETIC NOIR DARK VOID SCREEN ---
@@ -66,7 +64,8 @@ fun SpeakScreen(viewModel: MainViewModel) {
                 modifier = Modifier
                     .fillMaxSize()
                     .verticalScroll(scrollState)
-                    .weight(1f),
+                    .padding(horizontal = 24.dp)
+                    .padding(top = 16.dp, bottom = 24.dp),
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
                 Spacer(modifier = Modifier.height(64.dp))
@@ -383,7 +382,8 @@ fun SpeakScreen(viewModel: MainViewModel) {
                 modifier = Modifier
                     .fillMaxSize()
                     .verticalScroll(scrollState)
-                    .weight(1f)
+                    .padding(horizontal = 24.dp)
+                    .padding(top = 16.dp, bottom = 24.dp)
             ) {
                 Spacer(modifier = Modifier.height(64.dp))
 
@@ -460,6 +460,8 @@ fun SpeakScreen(viewModel: MainViewModel) {
                                 )
                             },
                             colors = TextFieldDefaults.colors(
+                                focusedTextColor = MaterialTheme.colorScheme.onSurface,
+                                unfocusedTextColor = MaterialTheme.colorScheme.onSurface,
                                 focusedContainerColor = Color.Transparent,
                                 unfocusedContainerColor = Color.Transparent,
                                 disabledContainerColor = Color.Transparent,
